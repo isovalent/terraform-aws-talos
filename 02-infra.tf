@@ -1,7 +1,7 @@
 # Public-facing security group for the external load balancer
 module "nlb_sg" {
   source  = "terraform-aws-modules/security-group/aws"
-  version = "~> 5.3"
+  version = "5.3.1"
 
   name        = "${var.cluster_name}-nlb"
   description = "Public-facing LB for Kubernetes and Talos API"
@@ -31,7 +31,7 @@ module "nlb_sg" {
 # Internal security group for Talos control-plane and worker nodes
 module "cluster_sg" {
   source  = "terraform-aws-modules/security-group/aws"
-  version = "~> 5.3"
+  version = "5.3.1"
 
   name        = var.cluster_name
   description = "Intra-cluster & traffic from NLB"

@@ -45,6 +45,18 @@
       "matchManagers": ["github-actions"],
       "automerge": true,
       "automergeType": "pr"
+    },
+    {
+      "description": "Pause automatic merges for HashiCorp Terraform providers during the security incident.",
+      "matchDatasources": ["terraform-provider"],
+      "matchPackageNames": ["hashicorp/*", "registry.terraform.io/hashicorp/*"],
+      "automerge": false
+    },
+    {
+      "description": "Pause automatic merges for Terraform CLI releases during the security incident.",
+      "matchDatasources": ["github-releases"],
+      "matchPackageNames": ["hashicorp/terraform"],
+      "automerge": false
     }
   ],
   "customManagers": [

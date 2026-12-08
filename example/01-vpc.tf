@@ -5,7 +5,7 @@ resource "random_id" "cluster" {
 }
 
 module "vpc" {
-  source = "git::https://github.com/isovalent/terraform-aws-vpc.git?ref=v1.20"
+  source = "git::https://github.com/isovalent/terraform-aws-vpc.git?ref=b12f459c82e791318bdf49f01fa026f97d1fdbaf"
 
   cidr   = var.vpc_cidr
   name   = "${var.cluster_name}-${random_id.cluster.dec}"
