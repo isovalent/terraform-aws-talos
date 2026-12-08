@@ -88,5 +88,3 @@ If the above destroy command fails, consider deleting the remaining resources us
 ```
 aws-delete-vpc -cluster-name <Name of your cluster>
 ```
-
-## Terraform Module Doc
