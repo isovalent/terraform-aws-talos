@@ -47,16 +47,21 @@
       "automergeType": "pr"
     },
     {
-      "description": "Pause automatic merges for HashiCorp Terraform providers during the security incident.",
+      "description": "Merge HashiCorp Terraform provider updates manually.",
       "matchDatasources": ["terraform-provider"],
       "matchPackageNames": ["hashicorp/*", "registry.terraform.io/hashicorp/*"],
       "automerge": false
     },
     {
-      "description": "Pause automatic merges for Terraform CLI releases during the security incident.",
+      "description": "Merge Terraform CLI updates manually.",
       "matchDatasources": ["github-releases"],
       "matchPackageNames": ["hashicorp/terraform"],
       "automerge": false
+    },
+    {
+      "description": "Limit concurrent GitHub Actions update PRs.",
+      "matchManagers": ["github-actions"],
+      "prConcurrentLimit": 1
     }
   ],
   "customManagers": [
