@@ -1,5 +1,5 @@
 module "cilium" {
-  source = "git::https://github.com/isovalent/terraform-k8s-cilium.git?ref=v1.6.8"
+  source = "git::https://github.com/isovalent/terraform-k8s-cilium.git?ref=d20a61ef7d9f4683ee9250ece0a644152bfdbedb"
 
   depends_on = [
     module.talos

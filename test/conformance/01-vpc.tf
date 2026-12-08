@@ -10,7 +10,7 @@ data "external" "public_ip" {
 }
 
 module "vpc" {
-  source = "git::https://github.com/isovalent/terraform-aws-vpc.git?ref=v1.12"
+  source = "git::https://github.com/isovalent/terraform-aws-vpc.git?ref=69bdf3f47e9cc92427e94b8557b37666cb19918c"
 
   cidr                = var.vpc_cidr
   name                = "${var.cluster_name}-${random_id.cluster.dec}"

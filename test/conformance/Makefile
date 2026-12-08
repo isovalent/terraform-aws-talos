@@ -43,7 +43,7 @@ init:
 			out=$$(date -u -d '+1 days' '+%Y-%m-%d') && echo -n "$$out" > .timestamp;\
 		fi;\
 	fi
-	terraform init --upgrade
+	terraform init
 
 ## Runs Terraform plan
 plan:
