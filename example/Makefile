@@ -43,10 +43,6 @@ print-talosconfig:
 test:
 	./tests/cilium-connectivity-test.sh
 
-## Generate/update terraform docs inside README.md (https://terraform-docs.io/user-guide/introduction/)
-docs:
-	terraform-docs .
-
 # COLORS
 GREEN  := $(shell tput -Txterm setaf 2)
 YELLOW := $(shell tput -Txterm setaf 3)
